@@ -1,0 +1,158 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="StudentManagementSystem.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+   <title>Student Management System</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        #divHeader {
+            background-color: lightblue;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #divHeader h2 {
+            color: red;
+            margin: 0;
+        }
+
+        #divHeader h3 {
+            margin: 0;
+        }
+
+        #divMenu {
+            background-color: #f5f5f5;
+            padding: 12px;
+            text-align: center;
+        }
+
+        #divMenu a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        #divMenu a:hover {
+            color: red;
+        }
+
+        #divContent {
+            padding: 20px;
+            min-height: 500px;
+        }
+
+        #footer {
+            background-color: #f1f1f1;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+
+    <asp:ContentPlaceHolder
+        ID="head"
+        runat="server">
+    </asp:ContentPlaceHolder>
+
+</head>
+
+<body>
+
+    <form id="form1" runat="server">
+
+        <asp:ScriptManager
+            ID="ScriptManager1"
+            runat="server">
+        </asp:ScriptManager>
+
+        <!-- Header -->
+
+        <div id="divHeader">
+
+            <h2>Student Management System</h2>
+
+            <asp:Label
+                ID="lblWelcome"
+                runat="server"
+                Text="Welcome User">
+            </asp:Label>
+
+        </div>
+
+        <!-- Menu -->
+
+        <div id="divMenu">
+
+            <asp:HyperLink
+                ID="hlHome"
+                runat="server"
+                NavigateUrl="~/Home.aspx"
+                Text="Home">
+            </asp:HyperLink>
+
+            <asp:HyperLink
+                ID="hlStudents"
+                runat="server"
+                NavigateUrl="~/Students.aspx"
+                Text="Students">
+            </asp:HyperLink>
+
+            <asp:HyperLink
+                ID="hlCourses"
+                runat="server"
+                NavigateUrl="~/Courses.aspx"
+                Text="Courses">
+            </asp:HyperLink>
+
+            <asp:HyperLink
+                ID="hlTeachers"
+                runat="server"
+                NavigateUrl="~/Teachers.aspx"
+                Text="Teachers">
+            </asp:HyperLink>
+
+            <asp:HyperLink
+                ID="hlReports"
+                runat="server"
+                NavigateUrl="~/Reports.aspx"
+                Text="Reports">
+            </asp:HyperLink>
+
+        </div>
+
+        <!-- Page Content -->
+
+        <div id="divContent">
+
+            <asp:ContentPlaceHolder
+                ID="body"
+                runat="server">
+            </asp:ContentPlaceHolder>
+
+        </div>
+
+        <!-- Footer -->
+
+        <div id="footer">
+
+            <h3>
+                © 2026 Student Management System
+            </h3>
+
+        </div>
+
+    </form>
+
+</body>
+</html>

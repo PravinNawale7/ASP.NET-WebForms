@@ -1,0 +1,57 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="StudentManagementSystemMASTER.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Student Management System</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style>
+        a{
+            text-decoration: none;
+        }
+        #header{
+            text-align: center;
+            color:red;
+        }
+        #nav{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        #footer{
+            text-align: center;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div id="header">
+            <h1>Student Management System</h1>
+        </div>
+
+        <div id="nav">
+            <asp:HyperLink ID="hlDashboard" runat="server" NavigateUrl="~/Dashboard.aspx" Text="Home"  />
+            <asp:HyperLink ID="hlStudent" runat="server" NavigateUrl="~/Student.aspx" Text="Students" />
+            <asp:HyperLink ID="hlTeacher" runat="server" NavigateUrl="~/Teacher.aspx" Text="Teachers" />
+            <asp:HyperLink ID="hlCourse"  runat="server" NavigateUrl="~/Course.aspx" Text="Courses"/>
+            <asp:HyperLink ID="hlReport" runat="server" NavigateUrl="~/Reports.aspx" Text="Reports" />
+        </div>
+
+        <hr />
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <hr />
+
+        <div id="footer">
+            Copyright @ 2026 Student Management System
+        </div>
+
+    </form>
+</body>
+</html>
